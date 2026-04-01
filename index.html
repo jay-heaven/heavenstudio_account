@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Account Deletion & Recovery Request</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .note {
+            font-size: 14px;
+            color: #555;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Account Deletion & Recovery</h1>
+
+    <p>
+        If you want to delete or recover your account, please contact us using the form below.
+        We will verify your ownership by asking a few questions such as:
+    </p>
+
+    <ul>
+        <li>Account associated email address</li>
+        <li>Device model</li>
+        <li>Last played date</li>
+        <li>Any purchase or transaction details (if applicable)</li>
+    </ul>
+
+    <p>
+        This is to ensure your account is secure and only the rightful owner can request changes.
+    </p>
+
+    <form action="https://your-server.com/request" method="POST">
+        <label>Your Email</label>
+        <input type="email" name="email" required>
+
+        <label>Account Email (if different)</label>
+        <input type="email" name="account_email">
+
+        <label>Device Model</label>
+        <input type="text" name="device_model">
+
+        <label>Last Played Date</label>
+        <input type="text" name="last_played">
+
+        <label>Additional Details</label>
+        <textarea name="details" rows="5" placeholder="Provide any useful information..."></textarea>
+
+        <button type="submit">Submit Request</button>
+    </form>
+
+    <p class="note">
+        You can also contact us directly at: <strong>jayy.heavenn@gmail.com</strong>
+    </p>
+</div>
+
+</body>
+</html>
